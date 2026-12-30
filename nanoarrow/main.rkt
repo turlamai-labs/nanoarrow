@@ -4,7 +4,7 @@
 ;; record batches from Racket, backed by the Apache Arrow nanoarrow C library
 ;; (no Arrow C++ or pyarrow required).
 ;;
-;; See nanoarrow/scribblings/nanoarrow.scrbl for the full documentation,
+;; See nanoarrow-doc/scribblings/nanoarrow.scrbl for the full documentation,
 ;; including the type mapping table and platform notes.
 
 (require racket/contract

@@ -93,7 +93,7 @@ raco pkg install --auto --link /path/to/nanoarrow
 | string (utf8) | `'string` | `(vectorof string?)` |
 
 完整文档：`raco docs nanoarrow`（或
-`nanoarrow/scribblings/nanoarrow.scrbl`）。
+`nanoarrow-doc/scribblings/nanoarrow.scrbl`）。
 
 ## 互操作测试
 

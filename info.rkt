@@ -14,12 +14,12 @@
 ;; in the package as a test.  The modules that load the nanoarrow native
 ;; library at require time cannot run on machines without it (the farm), so
 ;; they are omitted here; the CI workflow and
-;; `raco test nanoarrow/nanoarrow/test/nanoarrow-test.rkt` exercise the full
+;; `raco test nanoarrow/nanoarrow-test/nanoarrow-test.rkt` exercise the full
 ;; suite through the probe entry point.  test/interop is build-time fixture
 ;; tooling, not tests.
 (define test-omit-paths
-  '("nanoarrow/test/nanoarrow-tests.rkt" ; loaded conditionally by the probe
-    "nanoarrow/scribblings"              ; documentation, not tests
+  '("nanoarrow-test/nanoarrow-tests.rkt" ; loaded conditionally by the probe
+    "nanoarrow-doc"              ; documentation, not tests
     "test/interop"
     "nanoarrow/main.rkt"
     "nanoarrow/private/ffi.rkt"

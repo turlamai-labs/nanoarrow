@@ -5,7 +5,7 @@
 ;; Every C struct declared here was transcribed from the nanoarrow 0.9.0
 ;; headers (nanoarrow.h, nanoarrow/common/inline_types.h, nanoarrow_ipc.h)
 ;; and its size is asserted against the C layout by
-;; nanoarrow/test/nanoarrow-test.rkt. Do not reorder struct fields.
+;; nanoarrow-test/nanoarrow-test.rkt. Do not reorder struct fields.
 ;;
 ;; Library discovery: plain dlopen search first (respects
 ;; DYLD_FALLBACK_LIBRARY_PATH / LD_LIBRARY_PATH), then well-known install

@@ -64,4 +64,10 @@ jobs:
         run: raco pkg install --auto --link "$(pwd)"
 
       - name: Run tests
-        run: raco test nanoarrow/test/nanoarrow-test.rkt
+        run: raco test nanoarrow-test/nanoarrow-test.rkt
+
+      - name: Build Scribble reference and check package dependencies
+        run: raco setup --check-pkg-deps -l nanoarrow nanoarrow-doc
+      - name: Render the manual from nanoarrow-doc/
+        shell: bash
+        run: raco scribble --htmls --dest "$(pwd)/nanoarrow-doc-render" nanoarrow-doc/scribblings/nanoarrow.scrbl
