@@ -14,7 +14,7 @@ Multi-collection 包：collection 即 `nanoarrow/` 子目录，scribblings 声�
 export DYLD_FALLBACK_LIBRARY_PATH="$HOME/.nanoarrow/lib"   # macOS
 export LD_LIBRARY_PATH="$HOME/.nanoarrow/lib"              # Linux
 raco pkg install --auto --link "$(pwd)"
-raco test nanoarrow/test/nanoarrow-test.rkt
+raco test nanoarrow-test/nanoarrow-test.rkt
 ```
 
 ## 验证与发版

@@ -18,12 +18,12 @@
                   _ArrowIpcDecoder _ArrowIpcEncoder _ArrowIpcWriter
                   _ArrowIpcOutputStream)
          (only-in ffi/unsafe ctype-sizeof)
-         (file "../../test/data/expected.rkt")
+         (file "../test/data/expected.rkt")
          nanoarrow)
 
 ;; Golden fixtures live in the repository's test/data directory (they are
 ;; deliberately not part of the nanoarrow collection proper).
-(define-runtime-path data-dir "../../test/data")
+(define-runtime-path data-dir "../test/data")
 
 (define (data-file name) (path->string (build-path data-dir name)))
 (define (read-data name) (file->bytes (data-file name)))

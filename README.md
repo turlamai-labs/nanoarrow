@@ -94,7 +94,7 @@ Stream format equivalents: `record-batch->ipc-stream` /
 | string (utf8) | `'string` | `(vectorof string?)` |
 
 Full documentation: `raco docs nanoarrow` (or
-`nanoarrow/scribblings/nanoarrow.scrbl`).
+`nanoarrow-doc/scribblings/nanoarrow.scrbl`).
 
 ## Interop testing
 
